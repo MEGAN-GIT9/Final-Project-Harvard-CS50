@@ -58,7 +58,7 @@ This is the heart of the client-side application. It implements a hash-based sin
 - **Checkout Flow**  A multi-field shipping form collects the customer's name, email, phone, address, city, and ZIP code, along with a simulated credit card payment form. On submission, the cart contents are sent to the `/api/checkout` endpoint as JSON. The checkout page also displays an order summary with subtotal, tax (8%), delivery fee (free for orders over $500), and total.
 - **User Authentication**  Login and registration forms communicate with the server via POST requests. Session state is checked on page load via the `/api/session` endpoint. The UI updates to show the user's email and a logout button when authenticated.
 - **Toast Notifications**  A non-intrusive toast notification system provides feedback for cart actions, authentication events, and order confirmations.
-- **Static Pages** — The About, Deals & Discounts, and Terms & Conditions pages are rendered client-side with hardcoded content, providing information about the company, available promotions, and legal terms.
+- **Static Pages**  The About, Deals & Discounts, and Terms & Conditions pages are rendered client-side with hardcoded content, providing information about the company, available promotions, and legal terms.
 
 ### `static/style.css` - Custom Styles
 
