@@ -35,7 +35,7 @@ Defines the five interrelated SQLite tables:
 
 - **`users`**  Stores registered users with id, email (unique), hashed password, full name, and creation timestamp.
 - **`products`**  Stores product catalog data including category, price, image (emoji), star rating, review count, badge/label, physical dimensions (weight, width, height, depth), names and descriptions in both English and Georgian, and brand.
-- **`product_specs`**  A normalized table for product specifications. Each product has multiple specifications (like brand, model, display size, battery life, etc.) stored as key-value pairs in this table, keyed by language (English and Georgian). This is a design choice for database normalization — instead of having a fixed number of spec columns in the products table, the EAV (Entity-Attribute-Value) pattern allows each product to have a flexible number of specifications.
+- **`product_specs`**  A normalized table for product specifications. Each product has multiple specifications (like brand, model, display size, battery life, etc.) stored as key-value pairs in this table, keyed by language (English and Georgian). This is a design choice for database normalization  instead of having a fixed number of spec columns in the products table, the EAV (Entity-Attribute-Value) pattern allows each product to have a flexible number of specifications.
 - **`orders`**  Stores customer order information including the customer's name, email, phone, shipping address, city, ZIP code, total amount, delivery cost, order status, and a foreign key to the user who placed the order (nullable for guest checkout).
 - **`order_items`**  Stores individual line items within each order, linking to the product and recording the quantity and price at the time of purchase.
 
